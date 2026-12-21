@@ -54,11 +54,11 @@ const MEMBERSHIP_BENEFITS = [
   {
     en: {
       title: "Protection of Workers' Rights",
-      description: 'Support in protecting workersâ€™ constitutional and legal rights, and standing against injustice, exploitation, and discrimination.',
+      description: 'Support in protecting workers’ constitutional and legal rights, and standing against injustice, exploitation, and discrimination.',
     },
     mr: {
-      title: 'à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤¹à¤•à¥à¤•à¤¾à¤‚à¤šà¥‡ à¤¸à¤‚à¤°à¤•à¥à¤·à¤£',
-      description: 'à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤˜à¤Ÿà¤¨à¤¾à¤¤à¥à¤®à¤• à¤µ à¤•à¤¾à¤¯à¤¦à¥‡à¤¶à¥€à¤° à¤¹à¤•à¥à¤•à¤¾à¤‚à¤šà¥‡ à¤¸à¤‚à¤°à¤•à¥à¤·à¤£ à¤¤à¤¸à¥‡à¤š à¤…à¤¨à¥à¤¯à¤¾à¤¯, à¤¶à¥‹à¤·à¤£ à¤†à¤£à¤¿ à¤­à¥‡à¤¦à¤­à¤¾à¤µà¤¾à¤µà¤¿à¤°à¥à¤¦à¥à¤§ à¤¸à¤‚à¤˜à¤Ÿà¤¨à¥‡à¤šà¥‡ à¤ªà¤¾à¤ à¤¬à¤³.',
+      title: 'कामगारांच्या हक्कांचे संरक्षण',
+      description: 'कामगारांच्या घटनात्मक व कायदेशीर हक्कांचे संरक्षण तसेच अन्याय, शोषण आणि भेदभावाविरुद्ध संघटनेचे पाठबळ.',
     },
   },
   {
@@ -67,8 +67,8 @@ const MEMBERSHIP_BENEFITS = [
       description: 'Guidance on labour laws, employment disputes, workplace harassment, and unfair termination, with support where needed.',
     },
     mr: {
-      title: 'à¤•à¤¾à¤¯à¤¦à¥‡à¤¶à¥€à¤° à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨ à¤µ à¤¸à¤¹à¤¾à¤¯à¥à¤¯',
-      description: 'à¤•à¤¾à¤®à¤—à¤¾à¤° à¤•à¤¾à¤¯à¤¦à¥‡, à¤¨à¥‹à¤•à¤°à¥€à¤¸à¤‚à¤¬à¤‚à¤§à¤¿à¤¤ à¤µà¤¾à¤¦, à¤•à¤¾à¤®à¤¾à¤šà¥à¤¯à¤¾ à¤ à¤¿à¤•à¤¾à¤£à¥€ à¤¹à¥‹à¤£à¤¾à¤°à¤¾ à¤›à¤³ à¤†à¤£à¤¿ à¤…à¤¨à¥à¤¯à¤¾à¤¯à¤•à¤¾à¤°à¤• à¤¸à¥‡à¤µà¤¾à¤¸à¤®à¤¾à¤ªà¥à¤¤à¥€ à¤¯à¤¾à¤¬à¤¾à¤¬à¤¤ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨ à¤µ à¤¸à¤¹à¤¾à¤¯à¥à¤¯.',
+      title: 'कायदेशीर मार्गदर्शन व सहाय्य',
+      description: 'कामगार कायदे, नोकरीसंबंधित वाद, कामाच्या ठिकाणी होणारा छळ आणि अन्यायकारक सेवासमाप्ती याबाबत मार्गदर्शन व सहाय्य.',
     },
   },
   {
@@ -77,8 +77,8 @@ const MEMBERSHIP_BENEFITS = [
       description: 'Representation for wage increases, unpaid wages, minimum wages, overtime pay, bonuses, and other financial rights.',
     },
     mr: {
-      title: 'à¤¯à¥‹à¤—à¥à¤¯ à¤µà¥‡à¤¤à¤¨ à¤µ à¤†à¤°à¥à¤¥à¤¿à¤• à¤¹à¤•à¥à¤•à¤¾à¤‚à¤šà¥‡ à¤¸à¤‚à¤°à¤•à¥à¤·à¤£',
-      description: 'à¤µà¥‡à¤¤à¤¨à¤µà¤¾à¤¢, à¤¥à¤•à¥€à¤¤ à¤µà¥‡à¤¤à¤¨, à¤•à¤¿à¤®à¤¾à¤¨ à¤µà¥‡à¤¤à¤¨, à¤…à¤¤à¤¿à¤°à¤¿à¤•à¥à¤¤ à¤•à¤¾à¤®à¤¾à¤šà¤¾ à¤®à¥‹à¤¬à¤¦à¤²à¤¾, à¤¬à¥‹à¤¨à¤¸ à¤†à¤£à¤¿ à¤‡à¤¤à¤° à¤†à¤°à¥à¤¥à¤¿à¤• à¤¹à¤•à¥à¤•à¤¾à¤‚à¤¸à¤¾à¤ à¥€ à¤ªà¥à¤°à¤¤à¤¿à¤¨à¤¿à¤§à¤¿à¤¤à¥à¤µ.',
+      title: 'योग्य वेतन व आर्थिक हक्कांचे संरक्षण',
+      description: 'वेतनवाढ, थकीत वेतन, किमान वेतन, अतिरिक्त कामाचा मोबदला, बोनस आणि इतर आर्थिक हक्कांसाठी प्रतिनिधित्व.',
     },
   },
   {
@@ -87,8 +87,8 @@ const MEMBERSHIP_BENEFITS = [
       description: 'Union support against unlawful layoffs, unfair suspension, and termination.',
     },
     mr: {
-      title: 'à¤¨à¥‹à¤•à¤°à¥€à¤šà¥€ à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤à¤¤à¤¾',
-      description: 'à¤¬à¥‡à¤•à¤¾à¤¯à¤¦à¥‡à¤¶à¥€à¤° à¤•à¤¾à¤®à¤—à¤¾à¤° à¤•à¤ªà¤¾à¤¤, à¤…à¤¨à¥à¤¯à¤¾à¤¯à¤•à¤¾à¤°à¤• à¤¨à¤¿à¤²à¤‚à¤¬à¤¨ à¤†à¤£à¤¿ à¤¸à¥‡à¤µà¤¾à¤¸à¤®à¤¾à¤ªà¥à¤¤à¥€à¤µà¤¿à¤°à¥à¤¦à¥à¤§ à¤¸à¤‚à¤˜à¤Ÿà¤¨à¥‡à¤šà¥‡ à¤ªà¤¾à¤ à¤¬à¤³.',
+      title: 'नोकरीची सुरक्षितता',
+      description: 'बेकायदेशीर कामगार कपात, अन्यायकारक निलंबन आणि सेवासमाप्तीविरुद्ध संघटनेचे पाठबळ.',
     },
   },
   {
@@ -97,8 +97,8 @@ const MEMBERSHIP_BENEFITS = [
       description: 'Collective negotiations and representation with management on wages, working conditions, service benefits, and worker welfare.',
     },
     mr: {
-      title: 'à¤¸à¤¾à¤®à¥‚à¤¹à¤¿à¤• à¤µà¤¾à¤Ÿà¤¾à¤˜à¤¾à¤Ÿà¥€',
-      description: 'à¤µà¥‡à¤¤à¤¨à¤µà¤¾à¤¢, à¤•à¤¾à¤®à¤¾à¤šà¥à¤¯à¤¾ à¤…à¤Ÿà¥€, à¤¸à¥‡à¤µà¤¾-à¤¸à¥à¤µà¤¿à¤§à¤¾ à¤†à¤£à¤¿ à¤•à¤¾à¤®à¤—à¤¾à¤° à¤•à¤²à¥à¤¯à¤¾à¤£à¤¾à¤šà¥à¤¯à¤¾ à¤µà¤¿à¤µà¤¿à¤§ à¤µà¤¿à¤·à¤¯à¤¾à¤‚à¤µà¤° à¤µà¥à¤¯à¤µà¤¸à¥à¤¥à¤¾à¤ªà¤¨à¤¾à¤¸à¥‹à¤¬à¤¤ à¤¸à¤¾à¤®à¥‚à¤¹à¤¿à¤• à¤µà¤¾à¤Ÿà¤¾à¤˜à¤¾à¤Ÿà¥€ à¤µ à¤ªà¥à¤°à¤¤à¤¿à¤¨à¤¿à¤§à¤¿à¤¤à¥à¤µ.',
+      title: 'सामूहिक वाटाघाटी',
+      description: 'वेतनवाढ, कामाच्या अटी, सेवा-सुविधा आणि कामगार कल्याणाच्या विविध विषयांवर व्यवस्थापनासोबत सामूहिक वाटाघाटी व प्रतिनिधित्व.',
     },
   },
   {
@@ -107,18 +107,18 @@ const MEMBERSHIP_BENEFITS = [
       description: 'Guidance and assistance in accessing Provident Fund (PF), ESIC, gratuity, pension, maternity benefits, paid leave, and other applicable statutory benefits.',
     },
     mr: {
-      title: 'à¤•à¤¾à¤®à¤—à¤¾à¤° à¤•à¤²à¥à¤¯à¤¾à¤£ à¤µ à¤µà¥ˆà¤§à¤¾à¤¨à¤¿à¤• à¤²à¤¾à¤­',
-      description: 'à¤­à¤µà¤¿à¤·à¥à¤¯ à¤¨à¤¿à¤°à¥à¤µà¤¾à¤¹ à¤¨à¤¿à¤§à¥€ (PF), à¤•à¤°à¥à¤®à¤šà¤¾à¤°à¥€ à¤°à¤¾à¤œà¥à¤¯ à¤µà¤¿à¤®à¤¾ à¤¯à¥‹à¤œà¤¨à¤¾ (ESIC), à¤—à¥à¤°à¥…à¤šà¥à¤¯à¥à¤‡à¤Ÿà¥€, à¤¨à¤¿à¤µà¥ƒà¤¤à¥à¤¤à¤¿à¤µà¥‡à¤¤à¤¨, à¤ªà¥à¤°à¤¸à¥‚à¤¤à¥€ à¤²à¤¾à¤­, à¤ªà¤—à¤¾à¤°à¥€ à¤°à¤œà¤¾ à¤†à¤£à¤¿ à¤‡à¤¤à¤° à¤²à¤¾à¤—à¥‚ à¤µà¥ˆà¤§à¤¾à¤¨à¤¿à¤• à¤²à¤¾à¤­ à¤®à¤¿à¤³à¤µà¤¿à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨ à¤µ à¤¸à¤¹à¤¾à¤¯à¥à¤¯.',
+      title: 'कामगार कल्याण व वैधानिक लाभ',
+      description: 'भविष्य निर्वाह निधी (PF), कर्मचारी राज्य विमा योजना (ESIC), ग्रॅच्युइटी, निवृत्तिवेतन, प्रसूती लाभ, पगारी रजा आणि इतर लागू वैधानिक लाभ मिळविण्यासाठी मार्गदर्शन व सहाय्य.',
     },
   },
   {
     en: {
-      title: 'Resolution of Workersâ€™ Grievances',
+      title: 'Resolution of Workers’ Grievances',
       description: 'Efforts and representation to resolve workplace problems, management-related complaints, unfair treatment, and industrial disputes.',
     },
     mr: {
-      title: 'à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤¤à¤•à¥à¤°à¤¾à¤°à¥€à¤‚à¤šà¥‡ à¤¨à¤¿à¤µà¤¾à¤°à¤£',
-      description: 'à¤•à¤¾à¤®à¤¾à¤šà¥à¤¯à¤¾ à¤ à¤¿à¤•à¤¾à¤£à¥€ à¤‰à¤¦à¥à¤­à¤µà¤£à¤¾à¤±à¥à¤¯à¤¾ à¤¸à¤®à¤¸à¥à¤¯à¤¾, à¤µà¥à¤¯à¤µà¤¸à¥à¤¥à¤¾à¤ªà¤¨à¤¾à¤¶à¥€ à¤¸à¤‚à¤¬à¤‚à¤§à¤¿à¤¤ à¤¤à¤•à¥à¤°à¤¾à¤°à¥€, à¤…à¤¨à¥à¤¯à¤¾à¤¯à¤•à¤¾à¤°à¤• à¤µà¤¾à¤—à¤£à¥‚à¤• à¤†à¤£à¤¿ à¤”à¤¦à¥à¤¯à¥‹à¤—à¤¿à¤• à¤µà¤¾à¤¦ à¤¸à¥‹à¤¡à¤µà¤¿à¤£à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤ªà¥à¤°à¤¯à¤¤à¥à¤¨ à¤µ à¤ªà¥à¤°à¤¤à¤¿à¤¨à¤¿à¤§à¤¿à¤¤à¥à¤µ.',
+      title: 'कामगारांच्या तक्रारींचे निवारण',
+      description: 'कामाच्या ठिकाणी उद्भवणाऱ्या समस्या, व्यवस्थापनाशी संबंधित तक्रारी, अन्यायकारक वागणूक आणि औद्योगिक वाद सोडविण्यासाठी प्रयत्न व प्रतिनिधित्व.',
     },
   },
   {
@@ -127,8 +127,8 @@ const MEMBERSHIP_BENEFITS = [
       description: 'Ongoing efforts to promote worker safety, health, equal opportunities, and a dignified working environment.',
     },
     mr: {
-      title: 'à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤µ à¤¸à¤¨à¥à¤®à¤¾à¤¨à¤œà¤¨à¤• à¤•à¤¾à¤°à¥à¤¯à¤¸à¥à¤¥à¤³',
-      description: 'à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤à¤¤à¥‡à¤¸à¤¾à¤ à¥€, à¤†à¤°à¥‹à¤—à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€, à¤¸à¤®à¤¾à¤¨ à¤¸à¤‚à¤§à¥€à¤‚à¤¸à¤¾à¤ à¥€ à¤†à¤£à¤¿ à¤¸à¤¨à¥à¤®à¤¾à¤¨à¤œà¤¨à¤• à¤•à¤¾à¤®à¤¾à¤šà¥à¤¯à¤¾ à¤µà¤¾à¤¤à¤¾à¤µà¤°à¤£à¤¾à¤¸à¤¾à¤ à¥€ à¤¸à¤¾à¤¤à¤¤à¥à¤¯à¤ªà¥‚à¤°à¥à¤£ à¤ªà¥à¤°à¤¯à¤¤à¥à¤¨.',
+      title: 'सुरक्षित व सन्मानजनक कार्यस्थळ',
+      description: 'कामगारांच्या सुरक्षिततेसाठी, आरोग्यासाठी, समान संधींसाठी आणि सन्मानजनक कामाच्या वातावरणासाठी सातत्यपूर्ण प्रयत्न.',
     },
   },
   {
@@ -137,8 +137,8 @@ const MEMBERSHIP_BENEFITS = [
       description: 'Information and guidance on labour laws, constitutional rights, government welfare schemes, and employment-related issues.',
     },
     mr: {
-      title: 'à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤®à¤§à¥à¤¯à¥‡ à¤œà¤¨à¤œà¤¾à¤—à¥ƒà¤¤à¥€ à¤µ à¤¸à¤•à¥à¤·à¤®à¥€à¤•à¤°à¤£',
-      description: 'à¤•à¤¾à¤®à¤—à¤¾à¤° à¤•à¤¾à¤¯à¤¦à¥‡, à¤˜à¤Ÿà¤¨à¤¾à¤¤à¥à¤®à¤• à¤…à¤§à¤¿à¤•à¤¾à¤°, à¤¶à¤¾à¤¸à¤•à¥€à¤¯ à¤•à¤²à¥à¤¯à¤¾à¤£à¤•à¤¾à¤°à¥€ à¤¯à¥‹à¤œà¤¨à¤¾ à¤†à¤£à¤¿ à¤°à¥‹à¤œà¤—à¤¾à¤°à¤¾à¤¸à¤‚à¤¬à¤‚à¤§à¤¿à¤¤ à¤µà¤¿à¤µà¤¿à¤§ à¤µà¤¿à¤·à¤¯à¤¾à¤‚à¤šà¥€ à¤®à¤¾à¤¹à¤¿à¤¤à¥€ à¤µ à¤®à¤¾à¤°à¥à¤—à¤¦à¤°à¥à¤¶à¤¨.',
+      title: 'कामगारांमध्ये जनजागृती व सक्षमीकरण',
+      description: 'कामगार कायदे, घटनात्मक अधिकार, शासकीय कल्याणकारी योजना आणि रोजगारासंबंधित विविध विषयांची माहिती व मार्गदर्शन.',
     },
   },
   {
@@ -147,8 +147,8 @@ const MEMBERSHIP_BENEFITS = [
       description: 'A union that stands with workers in difficult times, advocates for their fair rights, and works for the collective good.',
     },
     mr: {
-      title: 'à¤¸à¤‚à¤˜à¤Ÿà¤¿à¤¤ à¤¶à¤•à¥à¤¤à¥€ à¤µ à¤à¤•à¤œà¥à¤Ÿà¥€à¤šà¥‡ à¤ªà¤¾à¤ à¤¬à¤³',
-      description: 'à¤¸à¤‚à¤•à¤Ÿà¤¾à¤šà¥à¤¯à¤¾ à¤•à¤¾à¤³à¤¾à¤¤ à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤ªà¤¾à¤ à¥€à¤¶à¥€ à¤‰à¤­à¥€ à¤°à¤¾à¤¹à¤£à¤¾à¤°à¥€, à¤¤à¥à¤¯à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤¨à¥à¤¯à¤¾à¤¯à¥à¤¯ à¤¹à¤•à¥à¤•à¤¾à¤‚à¤¸à¤¾à¤ à¥€ à¤¸à¤‚à¤˜à¤°à¥à¤· à¤•à¤°à¤£à¤¾à¤°à¥€ à¤†à¤£à¤¿ à¤¸à¤¾à¤®à¥‚à¤¹à¤¿à¤• à¤¹à¤¿à¤¤à¤¾à¤¸à¤¾à¤ à¥€ à¤•à¤¾à¤°à¥à¤¯ à¤•à¤°à¤£à¤¾à¤°à¥€ à¤¸à¤‚à¤˜à¤Ÿà¤¨à¤¾.',
+      title: 'संघटित शक्ती व एकजुटीचे पाठबळ',
+      description: 'संकटाच्या काळात कामगारांच्या पाठीशी उभी राहणारी, त्यांच्या न्याय्य हक्कांसाठी संघर्ष करणारी आणि सामूहिक हितासाठी कार्य करणारी संघटना.',
     },
   },
 ] as const;
@@ -269,22 +269,22 @@ export function MembershipPage() {
           <section className="mb-12 overflow-hidden rounded-3xl bg-white shadow-sm border border-slate-200">
             <div className="bg-navy-900 px-6 py-8 sm:px-10 sm:py-10 text-white">
               <p className="text-sm font-bold uppercase tracking-wider text-saffron-400">
-                {isMarathi ? 'à¤¸à¤­à¤¾à¤¸à¤¦à¤¤à¥à¤µà¤¾à¤šà¥‡ à¤«à¤¾à¤¯à¤¦à¥‡' : 'Membership Benefits'}
+                {isMarathi ? 'सभासदत्वाचे फायदे' : 'Membership Benefits'}
               </p>
               <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold">
-                {isMarathi ? 'à¤¤à¥à¤®à¤šà¤¾ à¤¹à¤•à¥à¤•, à¤¤à¥à¤®à¤šà¤¾ à¤†à¤µà¤¾à¤œ, à¤¤à¥à¤®à¤šà¥€ à¤¤à¤¾à¤•à¤¦!' : 'Your rights, your voice, your strength!'}
+                {isMarathi ? 'तुमचा हक्क, तुमचा आवाज, तुमची ताकद!' : 'Your rights, your voice, your strength!'}
               </h2>
               <p className="mt-3 max-w-3xl text-sm sm:text-base leading-relaxed text-slate-300">
                 {isMarathi
-                  ? 'à¤¦à¤°à¤°à¥‹à¤œ à¤à¤•à¤¾ à¤°à¥à¤ªà¤¯à¤¾à¤ªà¥‡à¤•à¥à¤·à¤¾à¤¹à¥€ à¤•à¤®à¥€ à¤–à¤°à¥à¤šà¤¾à¤¤ à¤­à¤¾à¤°à¤¤à¥€à¤¯ à¤•à¤¾à¤®à¤—à¤¾à¤° à¤¯à¥à¤¨à¤¿à¤¯à¤¨à¤šà¥‡ à¤¸à¤­à¤¾à¤¸à¤¦ à¤µà¥à¤¹à¤¾ à¤†à¤£à¤¿ à¤†à¤ªà¤²à¥à¤¯à¤¾ à¤¨à¥à¤¯à¤¾à¤¯à¥à¤¯ à¤¹à¤•à¥à¤•à¤¾à¤‚à¤¸à¤¾à¤ à¥€, à¤¸à¤¨à¥à¤®à¤¾à¤¨à¤¾à¤¸à¤¾à¤ à¥€ à¤µ à¤¸à¥à¤°à¤•à¥à¤·à¤¿à¤¤ à¤­à¤µà¤¿à¤·à¥à¤¯à¤¾à¤¸à¤¾à¤ à¥€ à¤¸à¤‚à¤˜à¤Ÿà¤¿à¤¤ à¤¶à¤•à¥à¤¤à¥€à¤šà¤¾ à¤­à¤¾à¤— à¤¬à¤¨à¤¾.'
+                  ? 'दररोज एका रुपयापेक्षाही कमी खर्चात भारतीय कामगार युनियनचे सभासद व्हा आणि आपल्या न्याय्य हक्कांसाठी, सन्मानासाठी व सुरक्षित भविष्यासाठी संघटित शक्तीचा भाग बना.'
                   : 'Join Bhartiya Kamgar Union for less than one rupee per day and become part of a united force for your fair rights, dignity, and a secure future.'}
               </p>
               <div className="mt-6 inline-flex flex-col rounded-2xl bg-white/10 px-5 py-3 ring-1 ring-white/15">
                 <span className="text-xs font-semibold uppercase tracking-wide text-slate-300">
-                  {isMarathi ? 'à¤µà¤¾à¤°à¥à¤·à¤¿à¤• à¤¸à¤­à¤¾à¤¸à¤¦à¤¤à¥à¤µ à¤¶à¥à¤²à¥à¤•' : 'Annual Membership Fee'}
+                  {isMarathi ? 'वार्षिक सभासदत्व शुल्क' : 'Annual Membership Fee'}
                 </span>
                 <span className="mt-0.5 text-2xl font-extrabold text-white">
-                  {isMarathi ? 'à¤«à¤•à¥à¤¤ â‚¹à¥¨à¥¬à¥¦/-' : 'Only â‚¹260'}
+                  {isMarathi ? 'फक्त ₹२६०/-' : 'Only ₹260'}
                 </span>
               </div>
             </div>
@@ -309,36 +309,36 @@ export function MembershipPage() {
 
               <div className="mt-8 rounded-2xl bg-slate-50 p-6 sm:p-8">
                 <h3 className="text-xl font-extrabold text-navy-900">
-                  {isMarathi ? 'à¤­à¤¾à¤°à¤¤à¥€à¤¯ à¤•à¤¾à¤®à¤—à¤¾à¤° à¤¯à¥à¤¨à¤¿à¤¯à¤¨à¤šà¥‡ à¤¸à¤­à¤¾à¤¸à¤¦ à¤•à¤¾ à¤µà¥à¤¹à¤¾à¤µà¥‡?' : 'Why become a member of Bhartiya Kamgar Union?'}
+                  {isMarathi ? 'भारतीय कामगार युनियनचे सभासद का व्हावे?' : 'Why become a member of Bhartiya Kamgar Union?'}
                 </h3>
                 <p className="mt-3 font-semibold text-slate-700">
                   {isMarathi
-                    ? 'à¤•à¥‹à¤£à¤¤à¥à¤¯à¤¾à¤¹à¥€ à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤²à¤¾ à¤…à¤¨à¥à¤¯à¤¾à¤¯à¤¾à¤µà¤¿à¤°à¥à¤¦à¥à¤§ à¤à¤•à¤Ÿà¥à¤¯à¤¾à¤¨à¥‡ à¤¸à¤‚à¤˜à¤°à¥à¤· à¤•à¤°à¤¾à¤µà¤¾ à¤²à¤¾à¤—à¥‚ à¤¨à¤¯à¥‡, à¤¹à¥€ à¤†à¤®à¤šà¥€ à¤­à¥‚à¤®à¤¿à¤•à¤¾ à¤†à¤¹à¥‡.'
+                    ? 'कोणत्याही कामगाराला अन्यायाविरुद्ध एकट्याने संघर्ष करावा लागू नये, ही आमची भूमिका आहे.'
                     : 'Our position is clear: no worker should have to fight injustice alone.'}
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-slate-600">
                   {isMarathi
-                    ? 'à¤ªà¤°à¤®à¤ªà¥‚à¤œà¥à¤¯ à¤¡à¥‰. à¤¬à¤¾à¤¬à¤¾à¤¸à¤¾à¤¹à¥‡à¤¬ à¤†à¤‚à¤¬à¥‡à¤¡à¤•à¤° à¤¯à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤¸à¤‚à¤µà¤¿à¤§à¤¾à¤¨à¤¾à¤¤à¥€à¤² à¤¸à¥à¤µà¤¾à¤¤à¤‚à¤¤à¥à¤°à¥à¤¯, à¤¸à¤®à¤¤à¤¾, à¤¬à¤‚à¤§à¥à¤¤à¤¾ à¤†à¤£à¤¿ à¤¨à¥à¤¯à¤¾à¤¯ à¤¯à¤¾ à¤®à¥‚à¤²à¥à¤¯à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤†à¤§à¤¾à¤°à¥‡, à¤¸à¤‚à¤¸à¥à¤¥à¤¾à¤ªà¤• à¤¸à¥à¤µà¤°à¥à¤—à¥€à¤¯ à¤¶à¥à¤°à¥€. à¤‰à¤²à¥à¤¹à¤¾à¤¸ à¤®à¥à¤¹à¤¾à¤¤à¥à¤°à¥‡ à¤¯à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤µà¤¿à¤šà¤¾à¤°à¤¾à¤‚à¤šà¤¾ à¤µ à¤•à¤¾à¤°à¥à¤¯à¤¾à¤šà¤¾ à¤µà¤¾à¤°à¤¸à¤¾ à¤ªà¥à¤¢à¥‡ à¤¨à¥‡à¤¤ à¤­à¤¾à¤°à¤¤à¥€à¤¯ à¤•à¤¾à¤®à¤—à¤¾à¤° à¤¯à¥à¤¨à¤¿à¤¯à¤¨ à¤ªà¥à¤°à¤¤à¥à¤¯à¥‡à¤• à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤šà¥à¤¯à¤¾ à¤¨à¥à¤¯à¤¾à¤¯à¥à¤¯ à¤¹à¤•à¥à¤•à¤¾à¤‚à¤¸à¤¾à¤ à¥€ à¤†à¤£à¤¿ à¤¸à¤¨à¥à¤®à¤¾à¤¨à¤¾à¤¸à¤¾à¤ à¥€ à¤•à¤Ÿà¤¿à¤¬à¤¦à¥à¤§ à¤†à¤¹à¥‡.'
-                    : 'Guided by the constitutional values of liberty, equality, fraternity, and justice, and carrying forward the legacy and work of our founder, Late Shri Ulhas Mhatre, Bhartiya Kamgar Union is committed to every workerâ€™s fair rights and dignity.'}
+                    ? 'परमपूज्य डॉ. बाबासाहेब आंबेडकर यांच्या संविधानातील स्वातंत्र्य, समता, बंधुता आणि न्याय या मूल्यांच्या आधारे, संस्थापक स्वर्गीय श्री. उल्हास म्हात्रे यांच्या विचारांचा व कार्याचा वारसा पुढे नेत भारतीय कामगार युनियन प्रत्येक कामगाराच्या न्याय्य हक्कांसाठी आणि सन्मानासाठी कटिबद्ध आहे.'
+                    : 'Guided by the constitutional values of liberty, equality, fraternity, and justice, and carrying forward the legacy and work of our founder, Late Shri Ulhas Mhatre, Bhartiya Kamgar Union is committed to every worker’s fair rights and dignity.'}
                 </p>
                 <blockquote className="mt-5 border-l-4 border-saffron-500 pl-4 font-bold text-navy-900">
                   {isMarathi
-                    ? 'â€œà¤ªà¤°à¤®à¤ªà¥‚à¤œà¥à¤¯ à¤¡à¥‰. à¤¬à¤¾à¤¬à¤¾à¤¸à¤¾à¤¹à¥‡à¤¬ à¤†à¤‚à¤¬à¥‡à¤¡à¤•à¤°à¤¾à¤‚à¤šà¥à¤¯à¤¾ à¤¸à¤‚à¤µà¤¿à¤§à¤¾à¤¨à¤¾à¤¨à¥à¤¸à¤¾à¤° à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤¨à¥€ à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤¸à¤¾à¤ à¥€ à¤šà¤¾à¤²à¤µà¤¿à¤²à¥‡à¤²à¥€ à¤«à¤•à¥à¤¤ à¤à¤•à¤®à¥‡à¤µ à¤¸à¤‚à¤˜à¤Ÿà¤¨à¤¾.â€'
-                    : 'â€œThe one and only union run by workers, for workers, in accordance with the Constitution of the revered Dr. Babasaheb Ambedkar.â€'}
+                    ? '“परमपूज्य डॉ. बाबासाहेब आंबेडकरांच्या संविधानानुसार कामगारांनी कामगारांसाठी चालविलेली फक्त एकमेव संघटना.”'
+                    : '“The one and only union run by workers, for workers, in accordance with the Constitution of the revered Dr. Babasaheb Ambedkar.”'}
                 </blockquote>
                 <p className="mt-5 font-semibold leading-relaxed text-navy-900">
                   {isMarathi
-                    ? 'à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤šà¥€ à¤à¤•à¤œà¥‚à¤Ÿ â€” à¤¹à¥€à¤š à¤†à¤®à¤šà¥€ à¤¤à¤¾à¤•à¤¦! à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤šà¤¾ à¤¹à¤•à¥à¤• â€” à¤¹à¤¾à¤š à¤†à¤®à¤šà¤¾ à¤¸à¤‚à¤˜à¤°à¥à¤·! à¤•à¤¾à¤®à¤—à¤¾à¤°à¤¾à¤‚à¤šà¤¾ à¤¸à¤¨à¥à¤®à¤¾à¤¨ â€” à¤¹à¥‡à¤š à¤†à¤®à¤šà¥‡ à¤§à¥à¤¯à¥‡à¤¯!'
-                    : 'Workersâ€™ unity â€” our strength! Workersâ€™ rights â€” our struggle! Workersâ€™ dignity â€” our goal!'}
+                    ? 'कामगारांची एकजूट — हीच आमची ताकद! कामगारांचा हक्क — हाच आमचा संघर्ष! कामगारांचा सन्मान — हेच आमचे ध्येय!'
+                    : 'Workers’ unity — our strength! Workers’ rights — our struggle! Workers’ dignity — our goal!'}
                 </p>
                 <div className="mt-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                   <div>
                     <p className="font-extrabold text-navy-900">
-                      {isMarathi ? 'à¤†à¤œà¤š à¤¸à¤­à¤¾à¤¸à¤¦ à¤µà¥à¤¹à¤¾!' : 'Join today!'}
+                      {isMarathi ? 'आजच सभासद व्हा!' : 'Join today!'}
                     </p>
                     <p className="mt-1 text-sm text-slate-600">
                       {isMarathi
-                        ? 'à¤…à¤²à¥à¤ª à¤¶à¥à¤²à¥à¤•, à¤­à¤•à¥à¤•à¤® à¤ªà¤¾à¤ à¤¬à¤³ à¤†à¤£à¤¿ à¤¨à¥à¤¯à¤¾à¤¯à¥à¤¯ à¤¹à¤•à¥à¤•à¤¾à¤‚à¤¸à¤¾à¤ à¥€ à¤¸à¤‚à¤˜à¤Ÿà¤¿à¤¤ à¤¬à¤³!'
+                        ? 'अल्प शुल्क, भक्कम पाठबळ आणि न्याय्य हक्कांसाठी संघटित बळ!'
                         : 'A small fee, strong support, and collective strength for fair rights!'}
                     </p>
                   </div>
@@ -346,7 +346,7 @@ export function MembershipPage() {
                     href="#membership-application"
                     className="inline-flex shrink-0 items-center justify-center rounded-xl bg-saffron-500 px-6 py-3 font-bold text-white transition-colors hover:bg-saffron-600"
                   >
-                    {isMarathi ? 'à¤¸à¤­à¤¾à¤¸à¤¦à¤¤à¥à¤µà¤¾à¤¸à¤¾à¤ à¥€ à¤…à¤°à¥à¤œ à¤•à¤°à¤¾' : 'Apply for Membership'}
+                    {isMarathi ? 'सभासदत्वासाठी अर्ज करा' : 'Apply for Membership'}
                   </a>
                 </div>
               </div>
