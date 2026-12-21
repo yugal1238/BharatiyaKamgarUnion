@@ -13,12 +13,7 @@ export const ORGANIZATION = {
       {
         label: 'Registered Office',
         address: 'Tata Colony, Prabudha Nagar, R. C. Marg, Chembur, Mumbai',
-      },
-      {
-        label: 'Head Office',
-        address: 'Patel Building, Near Jogeshwari Phatak (West), Mumbai',
-      },
-      {
+      },       {
         label: 'Chembur Branch Office',
         address: 'Jai Ambe Garage, Siddarth Colony Road, Chembur Naka, Chembur, Mumbai',
       },
