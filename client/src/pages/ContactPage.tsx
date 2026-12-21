@@ -159,8 +159,8 @@ export function ContactPage() {
               <div className="space-y-3 text-sm">
                 {ORGANIZATION.contact.offices.map((office, index) => {
                   const officeLabels = isMarathi
-                    ? ['नोंदणीकृत कार्यालय', 'मुख्य कार्यालय', 'चेंबूर शाखा कार्यालय', 'छत्रपती संभाजीनगर शाखा कार्यालय']
-                    : ['Registered Office', 'Head Office', 'Chembur Branch Office', 'Chhatrapati Sambhajinagar Branch Office'];
+                    ? ['नोंदणीकृत कार्यालय', 'चेंबूर शाखा कार्यालय', 'छत्रपती संभाजीनगर शाखा कार्यालय']
+                    : ['Registered Office', 'Chembur Branch Office', 'Chhatrapati Sambhajinagar Branch Office'];
                   return (
                     <div key={office.label} className="flex items-start gap-3 rounded-xl bg-white/5 p-3">
                       <MapPin className="w-4 h-4 text-saffron-400 shrink-0 mt-0.5" />
