@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #080E1E;
+  --color-navy-900: #0F1A36;
+  --color-navy-800: #162447;
+  --color-navy-700: #1F3260;
+  --color-navy-600: #2C4682;
+
+  --color-saffron-50: #FFF8EE;
+  --color-saffron-100: #FDECD3;
+  --color-saffron-200: #FBD6A2;
+  --color-saffron-300: #F8BA68;
+  --color-saffron-400: #F59E0B;
+  --color-saffron-500: #E67E22;
+  --color-saffron-600: #D96B12;
+  --color-saffron-700: #B45309;
+
+  --color-slate-ink: #1E293B;
+
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #1E293B;
+    background-color: #F8FAFC;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+}
+
+.tricolour-rule {
+  background: linear-gradient(90deg, #E67E22 0%, #E67E22 33.3%, #FFFFFF 33.3%, #FFFFFF 66.6%, #138808 66.6%, #138808 100%);
+}
+
+.hero-pattern {
+  background-image:
+    radial-gradient(circle at 85% 20%, rgba(230, 126, 34, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 12% 85%, rgba(44, 70, 130, 0.45) 0%, transparent 52%),
+    linear-gradient(135deg, #080E1E 0%, #0F1A36 55%, #162447 100%);
+}
+
+.site-watermark {
+  position: fixed;
+  top: 52%;
+  right: -0.5rem;
+  z-index: 30;
+  width: clamp(6rem, 14vw, 13rem);
+  max-height: 58vh;
+  object-fit: cover;
+  object-position: center top;
+  transform: translateY(-50%);
+  opacity: 0.1;
+  filter: grayscale(1);
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (max-width: 640px) {
+  .site-watermark {
+    right: -1rem;
+    width: 6rem;
+    max-height: 34vh;
+    opacity: 0.07;
+  }
+}
+
+.subtle-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.55s ease-out both;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .site-watermark {
+    display: none;
+  }
+}
