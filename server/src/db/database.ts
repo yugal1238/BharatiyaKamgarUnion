@@ -240,6 +240,15 @@ async function seedInitialData(db: DatabaseSync): Promise<void> {
   db.prepare(
     'UPDATE leadership SET photo_url = ? WHERE name = ? AND (photo_url IS NULL OR photo_url = ?)'
   ).run('/uploads/ulhas-mhatre.png', 'Late.Ulhas Yogendra Mhatre', '');
+  db.prepare(
+    'UPDATE leadership SET photo_url = ? WHERE name = ? AND (photo_url IS NULL OR photo_url = ?)'
+  ).run('/uploads/vicky-chavan-committee.png', 'Vicky Chavan', '');
+  db.prepare(
+    'UPDATE leadership SET photo_url = ? WHERE name = ? AND (photo_url IS NULL OR photo_url = ?)'
+  ).run('/uploads/buddhpriya-pagare.png', 'Buddhpriya Dhondiram Pagare', '');
+  db.prepare(
+    'UPDATE leadership SET photo_url = ? WHERE name = ? AND (photo_url IS NULL OR photo_url = ?)'
+  ).run('/uploads/jaychand-kasliwal.png', 'Dr. Jaychand Kasliwal', '');
 
   db.prepare(
     "UPDATE leadership SET name = ?, role = ?, photo_url = ? WHERE id = ?"
