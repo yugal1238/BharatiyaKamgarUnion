@@ -23,8 +23,8 @@ export const ORGANIZATION = {
         address: 'Jai Ambe Garage, Siddarth Colony Road, Chembur Naka, Chembur, Mumbai',
       },
       {
-        label: 'Aurangabad Branch Office',
-        address: 'Nikaje Complex, Eknath Nagar Road, Phule Nagar, Peer Bazar, Usmanpura, Aurangabad',
+        label: 'Chhatrapati Sambhajinagar Branch Office',
+        address: 'Nikaje Complex, Eknath Nagar Road, Phule Nagar, Peer Bazar, Usmanpura, Chhatrapati Sambhajinagar',
       },
     ],
   },
